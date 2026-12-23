@@ -12,8 +12,6 @@ A collection of ready-to-use n8n workflows powered by [ScrapeOps](https://scrape
 
 ## About ScrapeOps
 
-[ScrapeOps](https://scrapeops.io) provides a complete toolbox for web scraping operations, eliminating common challenges that developers face. The platform offers an all-in-one proxy solution with access to 20+ premium providers, advanced job scheduling with GitHub integration, and comprehensive real-time monitoring with customizable alerts.
+[ScrapeOps](https://scrapeops.io) aggregates 20+ web scraping APIs and residential proxy providers into one integration, routes each website to the best-performing option at the lowest cost, and switches automatically when one fails.
 
-What sets ScrapeOps apart is its focus on simplifying the entire scraping lifecycle - from proxy management and deployment to performance tracking and error handling - all through a single, intuitive dashboard. This integrated approach means you'll never worry about rotating proxies, handling CAPTCHAs, or setting up complex monitoring systems again.
-
-Whether you're building price trackers, market intelligence tools, or data-driven applications, ScrapeOps provides the infrastructure that makes web scraping less painful and more reliable.
+There are two main products: the [Web Scraping API](https://scrapeops.io/proxy-api-aggregator/), where you send a URL and pay per successful request, and the [Residential Proxy Aggregator](https://scrapeops.io/residential-mobile-proxy-aggregator/), where you pay per GB. ScrapeOps also offers a Parser API, Data APIs, and scraper monitoring and scheduling.
